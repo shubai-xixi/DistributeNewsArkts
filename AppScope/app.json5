@@ -1,0 +1,38 @@
+//{
+//  "app": {
+//    "bundleName": "com.example.distributenewsarkts",
+//    "vendor": "example",
+//    "versionCode": 1000000,
+//    "versionName": "1.0.0",
+//    "icon": "$media:layered_image",
+//    "label": "$string:app_name"
+//  }
+//}
+
+
+//{
+//  "app": {
+//    "bundleName": "com.huawei.codelab",
+//    "vendor": "huawei",
+//    "versionCode": 1000000,
+//    "versionName": "1.0.0",
+//    "icon": "$media:app_icon",
+//    "label": "$string:app_name",
+//    "description": "$string:app_description",
+//    "mainElement": "MainAbility",
+//    "deviceTypes": ["phone", "tablet", "car"],
+//    "distributedNotificationEnabled": true
+//  }
+//}
+
+{
+  "app": {
+    "bundleName": "com.example.news",
+    "vendor": "huawei",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:layered_image",
+    "label": "$string:app_name",
+    "description": "$string:app_description"
+  }
+}

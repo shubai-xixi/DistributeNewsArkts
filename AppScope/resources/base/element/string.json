@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "DistributeNewsArkts"
+    },
+    {
+      "name": "app_description",
+      "value": "分布式新闻客户端"
+    }
+  ]
+}
